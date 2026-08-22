@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Rajwada Multicuisine Restaurant | Royal Dining & Banquet - Amer Road, Jaipur</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cinzel & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            rajwada: {
+              gold: '#D4AF37',
+              amber: '#B45309',
+              dark: '#0A0A0A',
+              card: '#141210',
+              border: '#2C251E',
+              accent: '#9A3412'
+            }
+          },
+          fontFamily: {
+            royal: ['Cinzel', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          animation: {
+            'float-slow': 'float 5s ease-in-out infinite',
+            'float-rev': 'floatRev 6s ease-in-out infinite',
+            'pulse-gold': 'pulseGold 3s infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-12px)' },
+            },
+            floatRev: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(12px)' },
+            },
+            pulseGold: {
+              '0%, 100%': { opacity: '0.25', filter: 'blur(45px)' },
+              '50%': { opacity: '0.6', filter: 'blur(65px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .glass-royal {
+      background: rgba(18, 15, 13, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #FFF6D6 0%, #D4AF37 50%, #AA7C11 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      height: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #D4AF37;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="bg-rajwada-dark font-sans text-stone-200 antialiased selection:bg-rajwada-gold selection:text-black overflow-x-hidden">
+
+  <!-- Ambient Royal Aura -->
+  <div class="fixed top-10 left-1/4 w-[480px] h-[480px] bg-amber-600/10 rounded-full pointer-events-none animate-pulse-gold -z-10"></div>
+  <div class="fixed bottom-12 right-10 w-[420px] h-[420px] bg-rajwada-gold/10 rounded-full pointer-events-none animate-pulse-gold -z-10" style="animation-delay: 1.5s;"></div>
+
+  <!-- Top Hospitality Ribbon -->
+  <div class="bg-black/95 text-stone-400 text-xs py-2.5 px-4 border-b border-rajwada-border flex flex-wrap justify-between items-center z-50 relative">
+    <div class="flex items-center gap-4">
+      <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rajwada-gold"></i> Amer Road, Amber, Jaipur, RJ</span>
+      <span class="hidden md:flex items-center gap-1.5"><i class="fa-solid fa-clock text-rajwada-gold"></i> Open Today: Till 10:00 PM</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="tel:09251610586" class="hover:text-rajwada-gold transition font-medium"><i class="fa-solid fa-phone text-rajwada-gold mr-1"></i> 092516 10586</a>
+      <span class="bg-amber-950 text-amber-400 border border-amber-500/30 px-2.5 py-0.5 rounded-full font-bold text-[11px] flex items-center gap-1">
+        <i class="fa-solid fa-star text-[10px]"></i> 4.5 ★ Tripadvisor (109) • 4.0 ★ Justdial (1.8K+) • 4.2 ★ Magicpin (8)
+      </span>
+    </div>
+  </div>
+
+  <!-- Royal Navbar -->
+  <header class="sticky top-0 z-50 glass-royal border-b border-rajwada-gold/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl border border-rajwada-gold/60 bg-gradient-to-tr from-amber-950 to-stone-900 flex items-center justify-center text-rajwada-gold font-royal text-2xl font-bold shadow-lg shadow-amber-500/10 group-hover:rotate-12 transition-transform duration-300">
+          R
+        </div>
+        <div>
+          <h1 class="text-xl sm:text-2xl font-royal font-bold tracking-wider text-white">ROYAL RAJWADA</h1>
+          <p class="text-[9px] uppercase tracking-[0.3em] text-rajwada-gold font-semibold">Multicuisine Restaurant • Amer Road</p>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-semibold uppercase tracking-widest text-stone-300">
+        <a href="#about" class="hover:text-rajwada-gold transition">Heritage</a>
+        <a href="#menu" class="hover:text-rajwada-gold transition">Royal Feast</a>
+        <a href="#banquet" class="hover:text-rajwada-gold transition">Banquets & Events</a>
+        <a href="#reviews" class="hover:text-rajwada-gold transition">Ratings</a>
+        <a href="#reserve" class="hover:text-rajwada-gold transition">Table Booking</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://maps.google.com/?q=Royal+Rajwada+Multicuisine+Restaurant+Amer+Road+Jaipur" target="_blank" class="border border-rajwada-gold/30 hover:border-rajwada-gold text-rajwada-gold p-2.5 rounded-full transition text-xs" title="Directions">
+          <i class="fa-solid fa-diamond-turn-right"></i>
+        </a>
+        <a href="#reserve" class="bg-gradient-to-r from-rajwada-gold to-amber-600 hover:from-amber-400 hover:to-amber-500 text-stone-950 px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider transition transform hover:scale-105 shadow-lg shadow-amber-500/20">
+          Reserve Table
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center relative z-10">
+      
+      <!-- Text content -->
+      <div data-aos="fade-right" data-aos-duration="1000" class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-rajwada-gold/30 text-rajwada-gold text-xs font-semibold uppercase tracking-widest">
+          <i class="fa-solid fa-crown text-rajwada-gold"></i> Authentic Rajasthani & Multicuisine Palace Dining
+        </div>
+        <h2 class="text-4xl sm:text-6xl font-royal font-bold text-white leading-tight">
+          Experience <span class="gold-gradient-text italic">Regal Flavours</span> on Amer Road.
+        </h2>
+        <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl font-light">
+          Welcome to <strong class="text-white font-medium">Royal Rajwada Multicuisine Restaurant</strong>. Savor authentic royal Rajasthani thalis, rich Mughlai gravies, and delicious Continental dishes near the historic Amber Fort.
+        </p>
+
+        <div class="flex flex-wrap gap-4 pt-4">
+          <a href="#menu" class="bg-gradient-to-r from-rajwada-gold via-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-stone-950 font-bold px-8 py-4 rounded-full text-xs uppercase tracking-widest transition transform hover:-translate-y-1 shadow-lg shadow-amber-500/20 flex items-center gap-2">
+            Explore Royal Menu <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+          <a href="tel:09251610586" class="glass-royal hover:border-rajwada-gold text-stone-200 px-7 py-4 rounded-full text-xs font-bold uppercase tracking-widest transition flex items-center gap-2">
+            <i class="fa-solid fa-phone text-rajwada-gold text-sm"></i> Call 092516 10586
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-rajwada-border">
+          <div>
+            <div class="text-2xl font-royal font-bold text-rajwada-gold">4.5 ★</div>
+            <div class="text-[11px] text-stone-400 uppercase tracking-wider mt-0.5">Tripadvisor (109)</div>
+          </div>
+          <div>
+            <div class="text-2xl font-royal font-bold text-rajwada-gold">4.0 ★</div>
+            <div class="text-[11px] text-stone-400 uppercase tracking-wider mt-0.5">Justdial (1.8K+)</div>
+          </div>
+          <div>
+            <div class="text-2xl font-royal font-bold text-rajwada-gold">Amer Road</div>
+            <div class="text-[11px] text-stone-400 uppercase tracking-wider mt-0.5">Heritage Landmark</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Dual Frame -->
+      <div data-aos="fade-left" data-aos-duration="1200" class="lg:col-span-5 relative">
+        <div class="relative z-10 rounded-3xl overflow-hidden glass-royal p-2 border border-rajwada-gold/30 shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1000&auto=format&fit=crop" alt="Royal Rajwada Dining Ambience" class="rounded-2xl w-full h-80 sm:h-96 object-cover hover:scale-105 transition duration-700">
+        </div>
+
+        <!-- Floating Badge 1 -->
+        <div class="absolute -bottom-5 -left-5 glass-royal p-3.5 rounded-2xl shadow-2xl flex items-center gap-3 animate-float-slow z-20 border border-rajwada-gold/40">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-rajwada-gold flex items-center justify-center text-lg">
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-white font-royal">Royal Thali Specials</div>
+            <div class="text-[10px] text-stone-400">Traditional Rajasthani Spread</div>
+          </div>
+        </div>
+
+        <!-- Floating Badge 2 -->
+        <div class="absolute -top-5 -right-3 glass-royal p-3.5 rounded-2xl shadow-2xl flex items-center gap-3 animate-float-rev z-20 border border-rajwada-gold/40">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg">
+            <i class="fa-solid fa-chess-rook"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-white font-royal">Palace Ambience</div>
+            <div class="text-[10px] text-stone-400">Amer Road Heritage Setup</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-stone-950 border-y border-rajwada-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <span class="text-rajwada-gold text-xs font-bold uppercase tracking-widest">Heritage Hospitality</span>
+          <h3 class="text-3xl sm:text-4xl font-royal font-bold text-white mt-2">Dine Like Royalty Near Amer Fort</h3>
+          <p class="text-stone-300 text-sm mt-4 leading-relaxed font-light">
+            Royal Rajwada Multicuisine Restaurant offers a majestic dining experience on Amer Road. Whether you are returning from exploring the Amber Fort or hosting a family banquet, our master chefs curate exquisite North Indian, traditional Rajasthani, Chinese, and Continental dishes with unmatched royal hospitality.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-4">
+            <div class="flex items-center gap-2 text-xs text-stone-300"><i class="fa-solid fa-check text-rajwada-gold"></i> Spacious Family Dining Hall</div>
+            <div class="flex items-center gap-2 text-xs text-stone-300"><i class="fa-solid fa-check text-rajwada-gold"></i> Tourist & Group Friendly</div>
+          </div>
+        </div>
+        
+        <div data-aos="fade-left" class="grid grid-cols-2 gap-4">
+          <div class="glass-royal p-5 rounded-2xl text-center hover:border-rajwada-gold transition">
+            <i class="fa-solid fa-bowl-food text-rajwada-gold text-2xl mb-2"></i>
+            <h4 class="text-white text-sm font-bold font-royal">Rajasthani Thali</h4>
+            <p class="text-[11px] text-stone-400 mt-1">Dal Baati Churma, Gatte ki Sabzi & more</p>
+          </div>
+          <div class="glass-royal p-5 rounded-2xl text-center hover:border-rajwada-gold transition">
+            <i class="fa-solid fa-fire-burner text-rajwada-gold text-2xl mb-2"></i>
+            <h4 class="text-white text-sm font-bold font-royal">North Indian Curries</h4>
+            <p class="text-[11px] text-stone-400 mt-1">Rich Paneer gravies and tandoori breads</p>
+          </div>
+          <div class="glass-royal p-5 rounded-2xl text-center hover:border-rajwada-gold transition">
+            <i class="fa-solid fa-champagne-glasses text-rajwada-gold text-2xl mb-2"></i>
+            <h4 class="text-white text-sm font-bold font-royal">Banquet Events</h4>
+            <p class="text-[11px] text-stone-400 mt-1">Private parties and tour groups</p>
+          </div>
+          <div class="glass-royal p-5 rounded-2xl text-center hover:border-rajwada-gold transition">
+            <i class="fa-solid fa-car text-rajwada-gold text-2xl mb-2"></i>
+            <h4 class="text-white text-sm font-bold font-royal">Easy Parking</h4>
+            <p class="text-[11px] text-stone-400 mt-1">Ample parking space on Amer Road</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Digital Menu -->
+  <section id="menu" class="py-24 bg-rajwada-dark relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-xl mx-auto mb-14" data-aos="fade-up">
+        <span class="text-rajwada-gold text-xs font-bold uppercase tracking-widest bg-amber-500/10 px-3.5 py-1.5 rounded-full border border-rajwada-gold/20">Palace Culinary Spread</span>
+        <h3 class="text-3xl sm:text-5xl font-royal font-bold text-white mt-3">Royal Rajwada Menu</h3>
+        <p class="text-stone-400 mt-2 text-sm">Select a category to view dishes and place orders directly on WhatsApp</p>
+      </div>
+
+      <!-- Categories Filter Tabs -->
+      <div class="flex justify-center gap-3 overflow-x-auto pb-4 mb-12 custom-scrollbar" data-aos="fade-up" data-aos-delay="100">
+        <button onclick="filterMenu('all', this)" class="menu-tab px-6 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider bg-rajwada-gold text-stone-950 transition transform hover:scale-105 shadow-lg shadow-amber-500/10">All Specials</button>
+        <button onclick="filterMenu('rajasthani', this)" class="menu-tab px-6 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider glass-royal text-stone-300 hover:text-rajwada-gold transition transform hover:scale-105">Rajasthani Special</button>
+        <button onclick="filterMenu('paneer', this)" class="menu-tab px-6 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider glass-royal text-stone-300 hover:text-rajwada-gold transition transform hover:scale-105">Paneer & Gravies</button>
+        <button onclick="filterMenu('chinese', this)" class="menu-tab px-6 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider glass-royal text-stone-300 hover:text-rajwada-gold transition transform hover:scale-105">Chinese & Starters</button>
+        <button onclick="filterMenu('breads', this)" class="menu-tab px-6 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider glass-royal text-stone-300 hover:text-rajwada-gold transition transform hover:scale-105">Tandoori Breads</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        
+        <!-- Item 1 -->
+        <div class="menu-item glass-royal rounded-3xl p-6 relative group hover:border-rajwada-gold transition duration-300 transform hover:-translate-y-2 flex flex-col justify-between" data-category="rajasthani" data-aos="fade-up">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-emerald-500/20"></span>
+              <span class="bg-amber-500/20 text-rajwada-gold border border-rajwada-gold/30 text-[10px] font-bold px-2.5 py-0.5 rounded-full font-royal">Royal Specialty</span>
+            </div>
+            <h4 class="text-xl font-royal font-bold text-white mt-4 group-hover:text-rajwada-gold transition">Traditional Rajasthani Thali</h4>
+            <p class="text-stone-400 text-xs mt-2 leading-relaxed">Dal Baati Churma, Gatte ki Sabzi, Ker Sangri, Garlic Chutney, Bajre ki Roti, Chaas, and Desi Ghee Halwa.</p>
+          </div>
+          <div class="mt-8 flex justify-between items-center pt-4 border-t border-rajwada-border">
+            <span class="text-2xl font-bold text-white">₹350</span>
+            <button onclick="quickOrder('Traditional Rajasthani Thali')" class="bg-rajwada-gold hover:bg-yellow-400 text-stone-950 font-bold px-4 py-2 rounded-xl text-xs transition transform active:scale-95 flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp text-sm"></i> Order Direct
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="menu-item glass-royal rounded-3xl p-6 relative group hover:border-rajwada-gold transition duration-300 transform hover:-translate-y-2 flex flex-col justify-between" data-category="paneer" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-emerald-500/20"></span>
+              <span class="bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-[10px] font-bold px-2.5 py-0.5 rounded-full font-royal">Chef Choice</span>
+            </div>
+            <h4 class="text-xl font-royal font-bold text-white mt-4 group-hover:text-rajwada-gold transition">Rajwada Special Paneer Lababdar</h4>
+            <p class="text-stone-400 text-xs mt-2 leading-relaxed">Soft cottage cheese chunks cooked in a rich, velvety tomato-onion gravy infused with aromatic royal spices and fresh cream.</p>
+          </div>
+          <div class="mt-8 flex justify-between items-center pt-4 border-t border-rajwada-border">
+            <span class="text-2xl font-bold text-white">₹280</span>
+            <button onclick="quickOrder('Rajwada Special Paneer Lababdar')" class="bg-rajwada-gold hover:bg-yellow-400 text-stone-950 font-bold px-4 py-2 rounded-xl text-xs transition transform active:scale-95 flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp text-sm"></i> Order Direct
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="menu-item glass-royal rounded-3xl p-6 relative group hover:border-rajwada-gold transition duration-300 transform hover:-translate-y-2 flex flex-col justify-between" data-category="chinese" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-emerald-500/20"></span>
+            </div>
+            <h4 class="text-xl font-royal font-bold text-white mt-4 group-hover:text-rajwada-gold transition">Crispy Veg Salt & Pepper</h4>
+            <p class="text-stone-400 text-xs mt-2 leading-relaxed">Assorted garden vegetables tossed with crushed black peppercorns, bell peppers, garlic, and oriental sauces.</p>
+          </div>
+          <div class="mt-8 flex justify-between items-center pt-4 border-t border-rajwada-border">
+            <span class="text-2xl font-bold text-white">₹210</span>
+            <button onclick="quickOrder('Crispy Veg Salt & Pepper')" class="bg-rajwada-gold hover:bg-yellow-400 text-stone-950 font-bold px-4 py-2 rounded-xl text-xs transition transform active:scale-95 flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp text-sm"></i> Order Direct
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="menu-item glass-royal rounded-3xl p-6 relative group hover:border-rajwada-gold transition duration-300 transform hover:-translate-y-2 flex flex-col justify-between" data-category="rajasthani" data-aos="fade-up" data-aos-delay="300">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-emerald-500/20"></span>
+              <span class="bg-amber-500/20 text-rajwada-gold border border-rajwada-gold/30 text-[10px] font-bold px-2.5 py-0.5 rounded-full font-royal">Heritage Delicacy</span>
+            </div>
+            <h4 class="text-xl font-royal font-bold text-white mt-4 group-hover:text-rajwada-gold transition">Authentic Ker Sangri & Bajra Roti</h4>
+            <p class="text-stone-400 text-xs mt-2 leading-relaxed">Desert beans and berries cooked in traditional spices, served with hot roasted pearl millet flatbreads and white butter.</p>
+          </div>
+          <div class="mt-8 flex justify-between items-center pt-4 border-t border-rajwada-border">
+            <span class="text-2xl font-bold text-white">₹240</span>
+            <button onclick="quickOrder('Authentic Ker Sangri & Bajra Roti')" class="bg-rajwada-gold hover:bg-yellow-400 text-stone-950 font-bold px-4 py-2 rounded-xl text-xs transition transform active:scale-95 flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp text-sm"></i> Order Direct
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="menu-item glass-royal rounded-3xl p-6 relative group hover:border-rajwada-gold transition duration-300 transform hover:-translate-y-2 flex flex-col justify-between" data-category="paneer" data-aos="fade-up" data-aos-delay="400">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-emerald-500/20"></span>
+            </div>
+            <h4 class="text-xl font-royal font-bold text-white mt-4 group-hover:text-rajwada-gold transition">Dal Makhani Royal Style</h4>
+            <p class="text-stone-400 text-xs mt-2 leading-relaxed">Whole black lentils simmered overnight over slow charcoal embers with tomatoes, ginger, and generous dollops of butter.</p>
+          </div>
+          <div class="mt-8 flex justify-between items-center pt-4 border-t border-rajwada-border">
+            <span class="text-2xl font-bold text-white">₹210</span>
+            <button onclick="quickOrder('Dal Makhani Royal Style')" class="bg-rajwada-gold hover:bg-yellow-400 text-stone-950 font-bold px-4 py-2 rounded-xl text-xs transition transform active:scale-95 flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp text-sm"></i> Order Direct
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="menu-item glass-royal rounded-3xl p-6 relative group hover:border-rajwada-gold transition duration-300 transform hover:-translate-y-2 flex flex-col justify-between" data-category="breads" data-aos="fade-up" data-aos-delay="500">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-emerald-500/20"></span>
+              <span class="bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-[10px] font-bold px-2.5 py-0.5 rounded-full font-royal">Tandoor Fresh</span>
+            </div>
+            <h4 class="text-xl font-royal font-bold text-white mt-4 group-hover:text-rajwada-gold transition">Royal Stuffed Naan Basket</h4>
+            <p class="text-stone-400 text-xs mt-2 leading-relaxed">Assortment of Paneer, Onion, and Pudina stuffed tandoori naan brushed with pure butter.</p>
+          </div>
+          <div class="mt-8 flex justify-between items-center pt-4 border-t border-rajwada-border">
+            <span class="text-2xl font-bold text-white">₹130</span>
+            <button onclick="quickOrder('Royal Stuffed Naan Basket')" class="bg-rajwada-gold hover:bg-yellow-400 text-stone-950 font-bold px-4 py-2 rounded-xl text-xs transition transform active:scale-95 flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp text-sm"></i> Order Direct
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reserve" class="py-24 bg-stone-950 relative overflow-hidden border-t border-rajwada-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        
+        <div data-aos="fade-right">
+          <span class="text-rajwada-gold text-xs font-bold uppercase tracking-widest">Table Booking Desk</span>
+          <h3 class="text-3xl sm:text-5xl font-royal font-bold text-white mt-2 leading-tight">Reserve Your Royal Dining Table</h3>
+          <p class="text-stone-400 mt-4 text-sm leading-relaxed">
+            Planning a visit to Amer Road or organizing a group gathering? Book your table or banquet space in advance for seamless royal service.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="flex items-center gap-4 glass-royal p-4 rounded-2xl">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-rajwada-gold flex items-center justify-center text-lg">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <div class="text-xs text-stone-400">Direct Helpline</div>
+                <div class="text-sm font-bold text-white font-mono">092516 10586</div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 glass-royal p-4 rounded-2xl">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="text-xs text-stone-400">Address</div>
+                <div class="text-sm font-bold text-white">Amer Road, Amber, Jaipur, RJ</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div data-aos="fade-left" class="glass-royal p-8 sm:p-10 rounded-3xl border border-rajwada-gold/30 shadow-2xl relative">
+          <h4 class="text-2xl font-royal font-bold text-white mb-6 flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp text-emerald-400"></i> Direct WhatsApp Booking
+          </h4>
+          <form onsubmit="submitRajwadaBooking(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-stone-300 uppercase tracking-wider mb-1">Your Name</label>
+              <input type="text" id="rr-name" required placeholder="Gourav Yadav" class="w-full bg-stone-900 border border-rajwada-border rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-rajwada-gold transition" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-stone-300 uppercase tracking-wider mb-1">Phone Number</label>
+                <input type="tel" id="rr-phone" required placeholder="9251610586" class="w-full bg-stone-900 border border-rajwada-border rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-rajwada-gold transition" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-stone-300 uppercase tracking-wider mb-1">Booking Type</label>
+                <select id="rr-type" class="w-full bg-stone-900 border border-rajwada-border rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-rajwada-gold transition">
+                  <option>Restaurant Table (Family Dining)</option>
+                  <option>Tourist / Group Lunch or Dinner</option>
+                  <option>Banquet / Party Booking</option>
+                  <option>Takeaway Order</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-stone-300 uppercase tracking-wider mb-1">Date</label>
+                <input type="date" id="rr-date" required class="w-full bg-stone-900 border border-rajwada-border rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-rajwada-gold transition" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-stone-300 uppercase tracking-wider mb-1">Guests Count</label>
+                <select id="rr-guests" class="w-full bg-stone-900 border border-rajwada-border rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-rajwada-gold transition">
+                  <option>2 - 4 Guests</option>
+                  <option>5 - 10 Guests</option>
+                  <option>10 - 25 Guests (Group)</option>
+                  <option>25+ Guests (Large Party)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-stone-300 uppercase tracking-wider mb-1">Special Notes / Requests (Optional)</label>
+              <textarea id="rr-notes" rows="2" placeholder="e.g. Traditional Rajasthani Thali pre-order, high chair required, etc." class="w-full bg-stone-900 border border-rajwada-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-rajwada-gold transition"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-gradient-to-r from-rajwada-gold via-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-stone-950 font-bold py-4 rounded-xl transition text-xs uppercase tracking-widest shadow-lg shadow-amber-500/20 mt-2">
+              Send Booking to Royal Rajwada
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Google Directions -->
+  <footer id="location" class="bg-black border-t border-rajwada-border pt-16 pb-8 text-stone-400 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10 mb-12">
+      <div>
+        <h4 class="text-white text-xl font-royal font-bold mb-3 tracking-wide flex items-center gap-2">
+          Royal Rajwada Multicuisine Restaurant
+        </h4>
+        <p class="text-xs leading-relaxed text-stone-400">Amer Road's premier destination for authentic royal Rajasthani thalis, multi-cuisine delicacies, and grand hospitality near Amber Fort.</p>
+        <p class="mt-4 text-xs"><strong>Address:</strong> Amer Road, Amber, Jaipur, Rajasthan</p>
+      </div>
+
+      <div>
+        <h4 class="text-white text-sm font-semibold uppercase tracking-wider mb-3">Verified Ratings & Hours</h4>
+        <ul class="text-xs space-y-2">
+          <li>Daily: <strong>Morning till 10:00 PM</strong></li>
+          <li>Tripadvisor: <strong>4.5 ★ (109 reviews)</strong></li>
+          <li>Justdial: <strong>4.0 ★ (1,882 votes)</strong>[cite: 1]</li>
+          <li>Magicpin: <strong>4.2 ★ (8 reviews)</strong>[cite: 1]</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white text-sm font-semibold uppercase tracking-wider mb-3">Quick Navigation</h4>
+        <div class="flex flex-col gap-2.5">
+          <a href="https://maps.google.com/?q=Royal+Rajwada+Multicuisine+Restaurant+Amer+Road+Jaipur" target="_blank" class="glass-royal hover:border-rajwada-gold text-white px-4 py-2.5 rounded-lg text-xs font-semibold transition flex items-center gap-2">
+            <i class="fa-solid fa-diamond-turn-right text-rajwada-gold"></i> Get Directions (Google Maps)
+          </a>
+          <a href="tel:09251610586" class="glass-royal hover:border-rajwada-gold text-white px-4 py-2.5 rounded-lg text-xs font-semibold transition flex items-center gap-2">
+            <i class="fa-solid fa-phone text-rajwada-gold"></i> Call 092516 10586
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 text-center border-t border-rajwada-border pt-6 text-xs text-stone-600">
+      &copy; 2026 Royal Rajwada Multicuisine Restaurant (Amer Road, Jaipur). All rights reserved.
+    </div>
+  </footer>
+
+  <!-- AOS Animation Script & Booking Handler -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    function filterMenu(category, btn) {
+      const items = document.querySelectorAll('.menu-item');
+      const tabs = document.querySelectorAll('.menu-tab');
+
+      tabs.forEach(t => {
+        t.className = 'menu-tab px-6 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider glass-royal text-stone-300 hover:text-rajwada-gold transition transform hover:scale-105';
+      });
+      btn.className = 'menu-tab px-6 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider bg-rajwada-gold text-stone-950 transition transform hover:scale-105 shadow-lg shadow-amber-500/10';
+
+      items.forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.style.display = 'flex';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    function quickOrder(itemName) {
+      const msg = encodeURIComponent(`Hello Royal Rajwada Amer Road! I want to order: *${itemName}*. Please confirm availability.`);
+      window.open(`https://wa.me/919251610586?text=${msg}`, '_blank');
+    }
+
+    function submitRajwadaBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('rr-name').value;
+      const phone = document.getElementById('rr-phone').value;
+      const type = document.getElementById('rr-type').value;
+      const date = document.getElementById('rr-date').value;
+      const guests = document.getElementById('rr-guests').value;
+      const notes = document.getElementById('rr-notes').value;
+
+      const message = encodeURIComponent(`*New Table Reservation - Royal Rajwada Amer Road*\n\n*Name:* ${name}\n*Phone:* ${phone}\n*Booking Type:* ${type}\n*Date:* ${date}\n*Guests:* ${guests}\n*Special Request:* ${notes || 'None'}`);
+      window.open(`https://wa.me/919251610586?text=${message}`, '_blank');
+    }
+  </script>
+</body>
+</html>
